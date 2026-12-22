@@ -624,4 +624,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahilkhanqwerty0-ui/My_Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/sahilkhanqwerty0-ui/My_Leetcode/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
